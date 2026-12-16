@@ -17,6 +17,7 @@
 | :--- | :--- | :--- |
 | **[Excel-Order-to-Cash-Reconciliation](https://github.com/sonali190305/Excel-Order-to-Cash-Reconciliation)** | End-to-end order, payment, and SLA delivery breach reconciliation with an executive summary dashboard. | `XLOOKUP`, `SUMIFS`, `IF`, Data Validation, PivotTables |
 | **[freshkart-excel-data-cleaning-dashboard](https://github.com/sonali190305/freshkart-excel-data-cleaning-dashboard)** | Raw retail transaction cleaning, standardization, and dynamic KPI visualization. | `TRIM`, `PROPER`, Conditional Formatting, Pivot Charts |
+<img src="https://komarev.com/ghpvc/?username=sonali190305&style=flat" alt="" width="0" height="0" />
 
 ---
 
